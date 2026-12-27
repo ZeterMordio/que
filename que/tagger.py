@@ -14,8 +14,8 @@ from __future__ import annotations
 from pathlib import Path
 
 try:
+    from mutagen.id3 import ID3, TALB, TIT2, TPE1, ID3NoHeaderError
     from mutagen.mp4 import MP4
-    from mutagen.id3 import ID3, TIT2, TPE1, TALB, ID3NoHeaderError
     _MUTAGEN = True
 except ImportError:
     _MUTAGEN = False

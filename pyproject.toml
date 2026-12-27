@@ -25,7 +25,7 @@ include = ["que*"]
 [dependency-groups]
 dev = [
     "ruff>=0.9",
-    "pytest>=8.0",
+    "pytest>=9.0.3",
     "py2app>=0.28; platform_system == 'Darwin'",
 ]
 
